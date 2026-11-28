@@ -1,0 +1,4 @@
+filename,sha256,description
+notes.txt,13831f9b6f27d8e1a7fac1d89d139b3b12d5d1d6b9594bbd2f1a351d99dad980,demo reference
+blob.bin,fdeab9acf3710362bd2658cdc9a29e8f9c757fcf9811603a8c447cd1d9151108,demo reference
+broken.txt,not-a-hash,bad row
